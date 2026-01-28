@@ -1,0 +1,9 @@
+services:
+  {{SERVICE_NAME}}:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    env_file:
+      - .env
+    ports:
+      - "{{SERVER_PORT}}:{{SERVER_PORT}}"

@@ -1,0 +1,11 @@
+services:
+  {{SERVICE_NAME}}:
+    build:
+      context: .
+      dockerfile: Dockerfile.dev
+    env_file:
+      - .env
+    ports:
+      - "{{SERVER_PORT}}:{{SERVER_PORT}}"
+    volumes:
+      - ./:/app

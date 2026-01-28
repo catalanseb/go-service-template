@@ -1,0 +1,11 @@
+root = "."
+
+[build]
+cmd = "go build -o ./tmp/{{SERVICE_NAME}} ./cmd/api"
+bin = "./tmp/{{SERVICE_NAME}}"
+include_ext = ["go"]
+exclude_dir = ["tmp", "bin"]
+exclude_regex = ["_test\\.go$"]
+
+[log]
+time = false
